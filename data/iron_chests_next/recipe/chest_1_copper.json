@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "C#C",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "#": "minecraft:chest"
+  },
+  "result": {
+    "id": "iron_chests_next:chest_1_copper",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "iron_chests_next:chest_1_copper",
+    "iron_chests_next:chest_2_iron",
+    "iron_chests_next:chest_3_gold",
+    "iron_chests_next:chest_4_diamond",
+    "iron_chests_next:chest_5_crystal",
+    "iron_chests_next:chest_6_obsidian"
+  ]
+}

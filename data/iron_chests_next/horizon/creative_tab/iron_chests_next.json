@@ -1,0 +1,20 @@
+{
+  "title": "Iron Chests Next",
+  "icon": "iron_chests_next:chest_2_iron",
+  "items": [
+    "iron_chests_next:chest_1_copper",
+    "iron_chests_next:chest_2_iron",
+    "iron_chests_next:chest_3_gold",
+    "iron_chests_next:chest_4_diamond",
+    "iron_chests_next:chest_5_crystal",
+    "iron_chests_next:chest_6_obsidian",
+    "iron_chests_next:chest_7_dirt",
+    "iron_chests_next:upgrade_1_wood_to_copper",
+    "iron_chests_next:upgrade_2_wood_to_iron",
+    "iron_chests_next:upgrade_3_copper_to_iron",
+    "iron_chests_next:upgrade_4_iron_to_gold",
+    "iron_chests_next:upgrade_5_gold_to_diamond",
+    "iron_chests_next:upgrade_6_diamond_to_crystal",
+    "iron_chests_next:upgrade_7_diamond_to_obsidian"
+  ]
+}

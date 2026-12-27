@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "G#G",
+    "IGI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass",
+    "#": "iron_chests_next:chest_1_copper"
+  },
+  "result": {
+    "id": "iron_chests_next:chest_2_iron",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "D#D",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:diamond",
+    "#": "iron_chests_next:chest_3_gold"
+  },
+  "result": {
+    "id": "iron_chests_next:chest_4_diamond",
+    "count": 1
+  }
+}

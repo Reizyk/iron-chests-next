@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "D#D",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:dirt",
+    "#": "minecraft:chest"
+  },
+  "result": {
+    "id": "iron_chests_next:chest_7_dirt",
+    "count": 1
+  }
+}

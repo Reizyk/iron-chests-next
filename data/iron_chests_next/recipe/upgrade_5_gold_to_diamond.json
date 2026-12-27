@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "DYD",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:diamond",
+    "Y": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "iron_chests_next:upgrade_5_gold_to_diamond",
+    "count": 1
+  }
+}

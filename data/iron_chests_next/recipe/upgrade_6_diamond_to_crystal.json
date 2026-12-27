@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GOG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "iron_chests_next:upgrade_6_diamond_to_crystal",
+    "count": 1
+  }
+}

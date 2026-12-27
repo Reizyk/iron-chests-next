@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:barrel",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 3.0,
+    "requires_tool": true,
+    "sounds": "minecraft:glass",
+    "map_color": 31,
+    "occludes": false,
+    "render_shape": "ENTITYBLOCK_ANIMATED"
+  }
+}

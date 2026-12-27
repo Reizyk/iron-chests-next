@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "O#O",
+    "OOO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "#": "iron_chests_next:chest_4_diamond"
+  },
+  "result": {
+    "id": "iron_chests_next:chest_6_obsidian",
+    "count": 1
+  }
+}

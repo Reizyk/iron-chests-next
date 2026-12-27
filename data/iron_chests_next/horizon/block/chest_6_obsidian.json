@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:barrel",
+  "properties": {
+    "hardness": 5.0,
+    "explosion_resistance": 10000.0,
+    "requires_tool": true,
+    "sounds": "minecraft:obsidian",
+    "map_color": 29,
+    "occludes": false,
+    "render_shape": "ENTITYBLOCK_ANIMATED"
+  }
+}

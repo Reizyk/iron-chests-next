@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "iron_chests_next:chest_1_copper",
+    "iron_chests_next:chest_2_iron",
+    "iron_chests_next:chest_5_crystal"
+  ]
+}

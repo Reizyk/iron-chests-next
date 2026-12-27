@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "OGO",
+    "OOO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "iron_chests_next:upgrade_7_diamond_to_obsidian",
+    "count": 1
+  }
+}
