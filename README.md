@@ -4,6 +4,7 @@ Larger tiered single chests and in-place upgrade items for **Minecraft Horizon**
 
 
 <img width="2560" height="1365" alt="Screenshot_2" src="https://github.com/user-attachments/assets/2dd18838-d58e-4760-ab01-8e771cbf79c4" />
+
 ## Features
 - **7 Tiered Chests**:
   - Copper Chest (45 slots)
