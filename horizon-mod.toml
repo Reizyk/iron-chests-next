@@ -1,0 +1,13 @@
+id = "iron_chests_next"
+name = "Iron Chests Next"
+version = "1.0.0"
+description = "Larger tiered single chests (Copper, Iron, Gold, Diamond, Crystal, Obsidian, Dirt Chest) and upgrade items for Horizon."
+authors = ["Reizyk"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "3766fd3ba0a60883cc36eecc481a374f25aa23beee746627747c5d15ab7ee99d14dc75237120b29345b2be9cef9eab44ee5a04c905a0b0dfe941c03ab3d4b399"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
