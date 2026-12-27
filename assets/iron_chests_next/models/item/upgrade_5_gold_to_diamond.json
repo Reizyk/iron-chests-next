@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "iron_chests_next:item/gold_to_diamond_chest_upgrade"
+  }
+}

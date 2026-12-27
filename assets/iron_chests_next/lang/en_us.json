@@ -1,0 +1,23 @@
+{
+  "block.iron_chests_next.chest_1_copper": "Copper Chest",
+  "block.iron_chests_next.chest_2_iron": "Iron Chest",
+  "block.iron_chests_next.chest_3_gold": "Gold Chest",
+  "block.iron_chests_next.chest_4_diamond": "Diamond Chest",
+  "block.iron_chests_next.chest_5_crystal": "Crystal Chest",
+  "block.iron_chests_next.chest_6_obsidian": "Obsidian Chest",
+  "block.iron_chests_next.chest_7_dirt": "Dirt Chest",
+  "item.iron_chests_next.upgrade_1_wood_to_copper": "Wood to Copper Chest Upgrade",
+  "item.iron_chests_next.upgrade_2_wood_to_iron": "Wood to Iron Chest Upgrade",
+  "item.iron_chests_next.upgrade_3_copper_to_iron": "Copper to Iron Chest Upgrade",
+  "item.iron_chests_next.upgrade_4_iron_to_gold": "Iron to Gold Chest Upgrade",
+  "item.iron_chests_next.upgrade_5_gold_to_diamond": "Gold to Diamond Chest Upgrade",
+  "item.iron_chests_next.upgrade_6_diamond_to_crystal": "Diamond to Crystal Chest Upgrade",
+  "item.iron_chests_next.upgrade_7_diamond_to_obsidian": "Diamond to Obsidian Chest Upgrade",
+  "tooltip.iron_chests_next.upgrade_1_wood_to_copper": "Shift + Right-Click: Chest -> Copper Chest",
+  "tooltip.iron_chests_next.upgrade_2_wood_to_iron": "Shift + Right-Click: Chest -> Iron Chest",
+  "tooltip.iron_chests_next.upgrade_3_copper_to_iron": "Shift + Right-Click: Copper Chest -> Iron Chest",
+  "tooltip.iron_chests_next.upgrade_4_iron_to_gold": "Shift + Right-Click: Iron Chest -> Gold Chest",
+  "tooltip.iron_chests_next.upgrade_5_gold_to_diamond": "Shift + Right-Click: Gold Chest -> Diamond Chest",
+  "tooltip.iron_chests_next.upgrade_6_diamond_to_crystal": "Shift + Right-Click: Diamond Chest -> Crystal Chest",
+  "tooltip.iron_chests_next.upgrade_7_diamond_to_obsidian": "Shift + Right-Click: Diamond Chest -> Obsidian Chest"
+}

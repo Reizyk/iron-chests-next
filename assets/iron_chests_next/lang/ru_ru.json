@@ -1,0 +1,23 @@
+{
+  "block.iron_chests_next.chest_1_copper": "Медный сундук",
+  "block.iron_chests_next.chest_2_iron": "Железный сундук",
+  "block.iron_chests_next.chest_3_gold": "Золотой сундук",
+  "block.iron_chests_next.chest_4_diamond": "Алмазный сундук",
+  "block.iron_chests_next.chest_5_crystal": "Кристальный сундук",
+  "block.iron_chests_next.chest_6_obsidian": "Обсидиановый сундук",
+  "block.iron_chests_next.chest_7_dirt": "Земляной сундук",
+  "item.iron_chests_next.upgrade_1_wood_to_copper": "Улучшение: дерево → медь",
+  "item.iron_chests_next.upgrade_2_wood_to_iron": "Улучшение: дерево → железо",
+  "item.iron_chests_next.upgrade_3_copper_to_iron": "Улучшение: медь → железо",
+  "item.iron_chests_next.upgrade_4_iron_to_gold": "Улучшение: железо → золото",
+  "item.iron_chests_next.upgrade_5_gold_to_diamond": "Улучшение: золото → алмаз",
+  "item.iron_chests_next.upgrade_6_diamond_to_crystal": "Улучшение: алмаз → кристалл",
+  "item.iron_chests_next.upgrade_7_diamond_to_obsidian": "Улучшение: алмаз → обсидиан",
+  "tooltip.iron_chests_next.upgrade_1_wood_to_copper": "Shift + ПКМ: Сундук → Медный сундук",
+  "tooltip.iron_chests_next.upgrade_2_wood_to_iron": "Shift + ПКМ: Сундук → Железный сундук",
+  "tooltip.iron_chests_next.upgrade_3_copper_to_iron": "Shift + ПКМ: Медный сундук → Железный сундук",
+  "tooltip.iron_chests_next.upgrade_4_iron_to_gold": "Shift + ПКМ: Железный сундук → Золотой сундук",
+  "tooltip.iron_chests_next.upgrade_5_gold_to_diamond": "Shift + ПКМ: Золотой сундук → Алмазный сундук",
+  "tooltip.iron_chests_next.upgrade_6_diamond_to_crystal": "Shift + ПКМ: Алмазный сундук → Кристальный сундук",
+  "tooltip.iron_chests_next.upgrade_7_diamond_to_obsidian": "Shift + ПКМ: Алмазный сундук → Обсидиановый сундук"
+}
