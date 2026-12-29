@@ -1,9 +1,8 @@
 # Iron Chests Next
 
-Larger tiered single chests and in-place upgrade items for **Minecraft Horizon** (Rust / sandboxed WebAssembly, `horizon-mod-api 0.2`).
+Larger tiered single chests and in-place upgrade items for **Minecraft Horizon** (Rust / sandboxed WebAssembly, `horizon-mod-api 0.2`, targeting Horizon Nightly `2026-12-29` / `fbf1ec3`).
 
-
-<img width="2560" height="1365" alt="Screenshot_2" src="https://github.com/user-attachments/assets/2dd18838-d58e-4760-ab01-8e771cbf79c4" />
+Inspired by **Iron Chests** (no upstream code or assets are included — all code and textures were written from scratch for Horizon).
 
 ## Features
 - **7 Tiered Chests**:

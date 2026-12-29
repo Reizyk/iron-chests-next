@@ -1,6 +1,6 @@
 id = "iron_chests_next"
 name = "Iron Chests Next"
-version = "1.0.0"
+version = "1.0.1"
 description = "Larger tiered single chests (Copper, Iron, Gold, Diamond, Crystal, Obsidian, Dirt Chest) and upgrade items for Horizon."
 authors = ["Reizyk"]
 license = "MIT"
